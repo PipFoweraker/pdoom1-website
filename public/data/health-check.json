@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-02T06:22:01.276579",
+  "last_check": "2026-12-02T12:18:37.296937",
   "generated_by": "scripts/health-check.py via .github/workflows/health-checks.yml",
   "overall_status": "PASS",
   "total_tests": 11,
@@ -11,77 +11,77 @@
       "test": "Main Index File",
       "passed": true,
       "message": "✓ Found: public/index.html",
-      "timestamp": "2026-12-02T06:22:01.211803",
+      "timestamp": "2026-12-02T12:18:37.237662",
       "is_warning": false
     },
     {
       "test": "Config File",
       "passed": true,
       "message": "✓ Found: public/config.json",
-      "timestamp": "2026-12-02T06:22:01.211830",
+      "timestamp": "2026-12-02T12:18:37.237683",
       "is_warning": false
     },
     {
       "test": "Version Data",
       "passed": true,
       "message": "✓ Found: public/data/version.json",
-      "timestamp": "2026-12-02T06:22:01.211855",
+      "timestamp": "2026-12-02T12:18:37.237700",
       "is_warning": false
     },
     {
       "test": "Changelog Data",
       "passed": true,
       "message": "✓ Found: public/data/changes.json",
-      "timestamp": "2026-12-02T06:22:01.211875",
+      "timestamp": "2026-12-02T12:18:37.237713",
       "is_warning": false
     },
     {
       "test": "Config JSON",
       "passed": true,
       "message": "✓ Valid JSON: public/config.json",
-      "timestamp": "2026-12-02T06:22:01.211959",
+      "timestamp": "2026-12-02T12:18:37.237784",
       "is_warning": false
     },
     {
       "test": "Version JSON",
       "passed": true,
       "message": "✓ Valid JSON: public/data/version.json",
-      "timestamp": "2026-12-02T06:22:01.212097",
+      "timestamp": "2026-12-02T12:18:37.237872",
       "is_warning": false
     },
     {
       "test": "Changes JSON",
       "passed": true,
       "message": "✓ Valid JSON: public/data/changes.json",
-      "timestamp": "2026-12-02T06:22:01.212166",
+      "timestamp": "2026-12-02T12:18:37.237908",
       "is_warning": false
     },
     {
       "test": "Version Update Script",
       "passed": true,
       "message": "✓ Script compiles: scripts/update-version-info.py",
-      "timestamp": "2026-12-02T06:22:01.244910",
+      "timestamp": "2026-12-02T12:18:37.268435",
       "is_warning": false
     },
     {
       "test": "Stats Calculation Script",
       "passed": true,
       "message": "✓ Script compiles: scripts/calculate-game-stats.py",
-      "timestamp": "2026-12-02T06:22:01.276435",
+      "timestamp": "2026-12-02T12:18:37.296772",
       "is_warning": false
     },
     {
       "test": "Version Data Structure",
       "passed": true,
       "message": "✓ All required fields present",
-      "timestamp": "2026-12-02T06:22:01.276551",
+      "timestamp": "2026-12-02T12:18:37.296910",
       "is_warning": false
     },
     {
       "test": "Data Freshness",
       "passed": true,
       "message": "✓ Data is 0 days old",
-      "timestamp": "2026-12-02T06:22:01.276567",
+      "timestamp": "2026-12-02T12:18:37.296926",
       "is_warning": false
     }
   ],
