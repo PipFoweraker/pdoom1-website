@@ -4,34 +4,29 @@
   "period": "30d",
   "range": null,
   "source": "https://analytics.pdoom1.com",
-  "captured_at_utc": "2026-12-02T01:41:36+00:00",
+  "captured_at_utc": "2026-12-03T01:43:57+00:00",
   "sections": {
     "aggregate": {
       "results": {
         "pageviews": {
-          "value": 348
+          "value": 375
         },
         "visit_duration": {
-          "value": 156
+          "value": 147
         },
         "visitors": {
-          "value": 279
+          "value": 299
         },
         "visits": {
-          "value": 290
+          "value": 310
         },
         "bounce_rate": {
-          "value": 83
+          "value": 84
         }
       }
     },
     "timeseries": {
       "results": [
-        {
-          "date": "2026-11-02",
-          "pageviews": 6,
-          "visitors": 5
-        },
         {
           "date": "2026-11-03",
           "pageviews": 26,
@@ -176,6 +171,11 @@
           "date": "2026-12-01",
           "pageviews": 28,
           "visitors": 21
+        },
+        {
+          "date": "2026-12-02",
+          "pageviews": 33,
+          "visitors": 25
         }
       ]
     },
@@ -183,18 +183,18 @@
       "results": [
         {
           "source": "Direct / None",
-          "visitors": 206
+          "visitors": 224
         },
         {
           "source": "Google",
-          "visitors": 52
-        },
-        {
-          "source": "chatgpt.com",
-          "visitors": 4
+          "visitors": 54
         },
         {
           "source": "DuckDuckGo",
+          "visitors": 3
+        },
+        {
+          "source": "chatgpt.com",
           "visitors": 3
         },
         {
@@ -236,6 +236,10 @@
         {
           "source": "https://git.chanpinqingbaoju.com",
           "visitors": 1
+        },
+        {
+          "source": "nextgeeker.com",
+          "visitors": 1
         }
       ]
     },
@@ -243,18 +247,23 @@
       "results": [
         {
           "page": "/",
-          "pageviews": 129,
-          "visitors": 109
+          "pageviews": 135,
+          "visitors": 114
         },
         {
           "page": "/dashboard/",
-          "pageviews": 52,
+          "pageviews": 54,
           "visitors": 39
         },
         {
           "page": "/leaderboard/",
-          "pageviews": 19,
-          "visitors": 15
+          "pageviews": 22,
+          "visitors": 17
+        },
+        {
+          "page": "/game-stats/",
+          "pageviews": 12,
+          "visitors": 11
         },
         {
           "page": "/events/",
@@ -262,18 +271,18 @@
           "visitors": 10
         },
         {
-          "page": "/game-stats/",
-          "pageviews": 9,
-          "visitors": 9
-        },
-        {
           "page": "/blog/",
-          "pageviews": 7,
-          "visitors": 7
+          "pageviews": 8,
+          "visitors": 8
         },
         {
           "page": "/docs/",
-          "pageviews": 8,
+          "pageviews": 9,
+          "visitors": 8
+        },
+        {
+          "page": "/issues/",
+          "pageviews": 7,
           "visitors": 7
         },
         {
@@ -292,14 +301,14 @@
           "visitors": 6
         },
         {
-          "page": "/issues/",
-          "pageviews": 6,
-          "visitors": 6
-        },
-        {
           "page": "/resources/",
           "pageviews": 7,
           "visitors": 6
+        },
+        {
+          "page": "/game-changelog/",
+          "pageviews": 6,
+          "visitors": 5
         },
         {
           "page": "/events/arxiv_3b8e895af2010f42.html",
@@ -307,9 +316,9 @@
           "visitors": 4
         },
         {
-          "page": "/game-changelog/",
-          "pageviews": 5,
-          "visitors": 4
+          "page": "/bug-report/",
+          "pageviews": 3,
+          "visitors": 3
         },
         {
           "page": "/cats/",
@@ -327,7 +336,7 @@
           "visitors": 3
         },
         {
-          "page": "/bug-report/",
+          "page": "/design-notes/adr-0003-liability-ledger.html",
           "pageviews": 2,
           "visitors": 2
         },
@@ -362,11 +371,6 @@
           "visitors": 2
         },
         {
-          "page": "/events/arxiv_f699ce072a0d412e.html",
-          "pageviews": 2,
-          "visitors": 2
-        },
-        {
           "page": "/events/suggest-metadata.html",
           "pageviews": 2,
           "visitors": 2
@@ -397,12 +401,37 @@
           "visitors": 1
         },
         {
-          "page": "/design-notes/adr-0003-liability-ledger.html",
+          "page": "/design-notes/adr-0004-sa-channels-lead-time.html",
+          "pageviews": 1,
+          "visitors": 1
+        },
+        {
+          "page": "/design-notes/adr-0005-emergent-waves-seed-schedules.html",
+          "pageviews": 1,
+          "visitors": 1
+        },
+        {
+          "page": "/design-notes/adr-0007-alliances-third-client.html",
+          "pageviews": 1,
+          "visitors": 1
+        },
+        {
+          "page": "/design-notes/adr-0009-plan-months-two-speeds.html",
           "pageviews": 1,
           "visitors": 1
         },
         {
           "page": "/design-notes/adr-0011-effort-economy.html",
+          "pageviews": 1,
+          "visitors": 1
+        },
+        {
+          "page": "/design-notes/adr-0012-event-response-taxonomy.html",
+          "pageviews": 1,
+          "visitors": 1
+        },
+        {
+          "page": "/design-notes/adr-0013-cost-of-debt-engine.html",
           "pageviews": 1,
           "visitors": 1
         },
@@ -417,7 +446,22 @@
           "visitors": 1
         },
         {
+          "page": "/design-notes/adr-0017-anti-hollow-test-strategy.html",
+          "pageviews": 1,
+          "visitors": 1
+        },
+        {
+          "page": "/design-notes/adr-0018-render-only-office-doctrine.html",
+          "pageviews": 1,
+          "visitors": 1
+        },
+        {
           "page": "/design-notes/adr-0019-pull-from-demand-asset-pipeline.html",
+          "pageviews": 1,
+          "visitors": 1
+        },
+        {
+          "page": "/design-notes/adr-0020-machine-actor-identity.html",
           "pageviews": 1,
           "visitors": 1
         },
@@ -447,47 +491,7 @@
           "visitors": 1
         },
         {
-          "page": "/events/arxiv_0b1f4debe314fa2e.html",
-          "pageviews": 1,
-          "visitors": 1
-        },
-        {
           "page": "/events/arxiv_1405aec1edf8be7e.html",
-          "pageviews": 1,
-          "visitors": 1
-        },
-        {
-          "page": "/events/arxiv_21e9aed4c6db2398.html",
-          "pageviews": 1,
-          "visitors": 1
-        },
-        {
-          "page": "/events/arxiv_3d2e35721e7e6af2.html",
-          "pageviews": 1,
-          "visitors": 1
-        },
-        {
-          "page": "/events/arxiv_402f917ef1f85b47.html",
-          "pageviews": 1,
-          "visitors": 1
-        },
-        {
-          "page": "/events/arxiv_54c4066155dbf604.html",
-          "pageviews": 1,
-          "visitors": 1
-        },
-        {
-          "page": "/events/arxiv_584641e15cc07415.html",
-          "pageviews": 1,
-          "visitors": 1
-        },
-        {
-          "page": "/events/arxiv_709c102c9237b620.html",
-          "pageviews": 1,
-          "visitors": 1
-        },
-        {
-          "page": "/events/arxiv_80f6a648f25568e2.html",
           "pageviews": 1,
           "visitors": 1
         }
@@ -497,11 +501,15 @@
       "results": [
         {
           "country": "US",
-          "visitors": 74
+          "visitors": 76
         },
         {
           "country": "CN",
-          "visitors": 34
+          "visitors": 48
+        },
+        {
+          "country": "SG",
+          "visitors": 17
         },
         {
           "country": "AU",
@@ -510,14 +518,6 @@
         {
           "country": "CO",
           "visitors": 14
-        },
-        {
-          "country": "SG",
-          "visitors": 14
-        },
-        {
-          "country": "EC",
-          "visitors": 12
         },
         {
           "country": "GB",
@@ -532,6 +532,10 @@
           "visitors": 11
         },
         {
+          "country": "EC",
+          "visitors": 11
+        },
+        {
           "country": "BR",
           "visitors": 9
         },
@@ -541,15 +545,19 @@
         },
         {
           "country": "AR",
-          "visitors": 8
+          "visitors": 7
         },
         {
           "country": "HK",
-          "visitors": 7
+          "visitors": 6
         },
         {
           "country": "FR",
           "visitors": 5
+        },
+        {
+          "country": "KR",
+          "visitors": 4
         },
         {
           "country": "PE",
@@ -565,10 +573,6 @@
         },
         {
           "country": "JP",
-          "visitors": 3
-        },
-        {
-          "country": "KR",
           "visitors": 3
         },
         {
@@ -628,11 +632,19 @@
           "visitors": 1
         },
         {
+          "country": "IQ",
+          "visitors": 1
+        },
+        {
           "country": "IT",
           "visitors": 1
         },
         {
           "country": "MT",
+          "visitors": 1
+        },
+        {
+          "country": "MU",
           "visitors": 1
         },
         {
@@ -649,6 +661,10 @@
         },
         {
           "country": "VN",
+          "visitors": 1
+        },
+        {
+          "country": "XK",
           "visitors": 1
         }
       ]
@@ -674,11 +690,11 @@
   "errors": {},
   "coverage": {
     "days_returned": 30,
-    "first_date": "2026-11-02",
-    "last_date": "2026-12-01",
+    "first_date": "2026-11-03",
+    "last_date": "2026-12-02",
     "missing_dates": [],
     "zero_dates": [],
     "note": "missing_dates are days the API omitted inside the span it returned; they are recorded, never interpolated"
   },
-  "snapshot_date": "2026-12-02"
+  "snapshot_date": "2026-12-03"
 }
