@@ -4,21 +4,21 @@
   "period": "30d",
   "range": null,
   "source": "https://analytics.pdoom1.com",
-  "captured_at_utc": "2026-12-04T01:43:32+00:00",
+  "captured_at_utc": "2026-12-05T01:31:45+00:00",
   "sections": {
     "aggregate": {
       "results": {
         "pageviews": {
-          "value": 361
+          "value": 363
         },
         "visit_duration": {
-          "value": 150
+          "value": 155
         },
         "visitors": {
-          "value": 294
+          "value": 290
         },
         "visits": {
-          "value": 302
+          "value": 298
         },
         "bounce_rate": {
           "value": 83
@@ -27,11 +27,6 @@
     },
     "timeseries": {
       "results": [
-        {
-          "date": "2026-11-04",
-          "pageviews": 13,
-          "visitors": 13
-        },
         {
           "date": "2026-11-05",
           "pageviews": 8,
@@ -176,6 +171,11 @@
           "date": "2026-12-03",
           "pageviews": 12,
           "visitors": 9
+        },
+        {
+          "date": "2026-12-04",
+          "pageviews": 15,
+          "visitors": 9
         }
       ]
     },
@@ -183,11 +183,11 @@
       "results": [
         {
           "source": "Direct / None",
-          "visitors": 219
+          "visitors": 216
         },
         {
           "source": "Google",
-          "visitors": 54
+          "visitors": 53
         },
         {
           "source": "DuckDuckGo",
@@ -247,13 +247,13 @@
       "results": [
         {
           "page": "/",
-          "pageviews": 129,
-          "visitors": 110
+          "pageviews": 128,
+          "visitors": 109
         },
         {
           "page": "/dashboard/",
-          "pageviews": 51,
-          "visitors": 37
+          "pageviews": 53,
+          "visitors": 35
         },
         {
           "page": "/leaderboard/",
@@ -272,22 +272,22 @@
         },
         {
           "page": "/blog/",
-          "pageviews": 8,
-          "visitors": 8
+          "pageviews": 9,
+          "visitors": 9
         },
         {
           "page": "/press/",
+          "pageviews": 9,
+          "visitors": 9
+        },
+        {
+          "page": "/issues/",
           "pageviews": 8,
           "visitors": 8
         },
         {
           "page": "/docs/",
           "pageviews": 8,
-          "visitors": 7
-        },
-        {
-          "page": "/issues/",
-          "pageviews": 7,
           "visitors": 7
         },
         {
@@ -311,14 +311,14 @@
           "visitors": 5
         },
         {
-          "page": "/events/arxiv_3b8e895af2010f42.html",
+          "page": "/bug-report/",
           "pageviews": 4,
           "visitors": 4
         },
         {
-          "page": "/bug-report/",
-          "pageviews": 3,
-          "visitors": 3
+          "page": "/events/arxiv_3b8e895af2010f42.html",
+          "pageviews": 4,
+          "visitors": 4
         },
         {
           "page": "/cats/",
@@ -351,12 +351,12 @@
           "visitors": 2
         },
         {
-          "page": "/events/arxiv_14ff96fd6948a4bf.html",
+          "page": "/docs/roadmap/",
           "pageviews": 2,
           "visitors": 2
         },
         {
-          "page": "/events/arxiv_393a7a93bd7a4f33.html",
+          "page": "/events/arxiv_14ff96fd6948a4bf.html",
           "pageviews": 2,
           "visitors": 2
         },
@@ -466,11 +466,6 @@
           "visitors": 1
         },
         {
-          "page": "/docs/roadmap/",
-          "pageviews": 1,
-          "visitors": 1
-        },
-        {
           "page": "/events/apollo_scheming_evals_2024.html",
           "pageviews": 1,
           "visitors": 1
@@ -494,6 +489,11 @@
           "page": "/events/arxiv_1405aec1edf8be7e.html",
           "pageviews": 1,
           "visitors": 1
+        },
+        {
+          "page": "/events/arxiv_21e9aed4c6db2398.html",
+          "pageviews": 1,
+          "visitors": 1
         }
       ]
     },
@@ -505,7 +505,7 @@
         },
         {
           "country": "CN",
-          "visitors": 46
+          "visitors": 48
         },
         {
           "country": "SG",
@@ -513,18 +513,6 @@
         },
         {
           "country": "AU",
-          "visitors": 12
-        },
-        {
-          "country": "CO",
-          "visitors": 12
-        },
-        {
-          "country": "GB",
-          "visitors": 12
-        },
-        {
-          "country": "VE",
           "visitors": 12
         },
         {
@@ -536,7 +524,19 @@
           "visitors": 11
         },
         {
+          "country": "VE",
+          "visitors": 11
+        },
+        {
+          "country": "GB",
+          "visitors": 10
+        },
+        {
           "country": "BR",
+          "visitors": 9
+        },
+        {
+          "country": "CO",
           "visitors": 9
         },
         {
@@ -545,11 +545,7 @@
         },
         {
           "country": "HK",
-          "visitors": 6
-        },
-        {
-          "country": "IN",
-          "visitors": 6
+          "visitors": 7
         },
         {
           "country": "FR",
@@ -557,6 +553,14 @@
         },
         {
           "country": "KR",
+          "visitors": 5
+        },
+        {
+          "country": "IN",
+          "visitors": 4
+        },
+        {
+          "country": "JP",
           "visitors": 4
         },
         {
@@ -568,14 +572,6 @@
           "visitors": 3
         },
         {
-          "country": "FI",
-          "visitors": 3
-        },
-        {
-          "country": "JP",
-          "visitors": 3
-        },
-        {
           "country": "BE",
           "visitors": 2
         },
@@ -584,7 +580,11 @@
           "visitors": 2
         },
         {
-          "country": "CA",
+          "country": "ES",
+          "visitors": 2
+        },
+        {
+          "country": "FI",
           "visitors": 2
         },
         {
@@ -612,6 +612,10 @@
           "visitors": 1
         },
         {
+          "country": "CA",
+          "visitors": 1
+        },
+        {
           "country": "CH",
           "visitors": 1
         },
@@ -625,10 +629,6 @@
         },
         {
           "country": "EG",
-          "visitors": 1
-        },
-        {
-          "country": "ES",
           "visitors": 1
         },
         {
@@ -683,9 +683,9 @@
     "goals": {
       "results": [
         {
-          "events": 14,
+          "events": 15,
           "goal": "Outbound Link: Click",
-          "visitors": 11
+          "visitors": 12
         },
         {
           "events": 11,
@@ -698,11 +698,11 @@
   "errors": {},
   "coverage": {
     "days_returned": 30,
-    "first_date": "2026-11-04",
-    "last_date": "2026-12-03",
+    "first_date": "2026-11-05",
+    "last_date": "2026-12-04",
     "missing_dates": [],
     "zero_dates": [],
     "note": "missing_dates are days the API omitted inside the span it returned; they are recorded, never interpolated"
   },
-  "snapshot_date": "2026-12-04"
+  "snapshot_date": "2026-12-05"
 }
