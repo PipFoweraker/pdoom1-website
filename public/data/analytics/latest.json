@@ -4,12 +4,12 @@
   "period": "30d",
   "range": null,
   "source": "https://analytics.pdoom1.com",
-  "captured_at_utc": "2026-12-05T01:31:45+00:00",
+  "captured_at_utc": "2026-12-06T01:31:50+00:00",
   "sections": {
     "aggregate": {
       "results": {
         "pageviews": {
-          "value": 363
+          "value": 366
         },
         "visit_duration": {
           "value": 155
@@ -21,17 +21,12 @@
           "value": 298
         },
         "bounce_rate": {
-          "value": 83
+          "value": 82
         }
       }
     },
     "timeseries": {
       "results": [
-        {
-          "date": "2026-11-05",
-          "pageviews": 8,
-          "visitors": 8
-        },
         {
           "date": "2026-11-06",
           "pageviews": 8,
@@ -176,6 +171,11 @@
           "date": "2026-12-04",
           "pageviews": 15,
           "visitors": 9
+        },
+        {
+          "date": "2026-12-05",
+          "pageviews": 11,
+          "visitors": 8
         }
       ]
     },
@@ -183,23 +183,23 @@
       "results": [
         {
           "source": "Direct / None",
-          "visitors": 216
+          "visitors": 214
         },
         {
           "source": "Google",
-          "visitors": 53
-        },
-        {
-          "source": "DuckDuckGo",
-          "visitors": 3
+          "visitors": 56
         },
         {
           "source": "chatgpt.com",
-          "visitors": 3
+          "visitors": 4
         },
         {
           "source": "go.bsky.app",
           "visitors": 3
+        },
+        {
+          "source": "DuckDuckGo",
+          "visitors": 2
         },
         {
           "source": "aocr.org",
@@ -247,18 +247,18 @@
       "results": [
         {
           "page": "/",
-          "pageviews": 128,
-          "visitors": 109
+          "pageviews": 130,
+          "visitors": 110
         },
         {
           "page": "/dashboard/",
-          "pageviews": 53,
-          "visitors": 35
+          "pageviews": 56,
+          "visitors": 37
         },
         {
           "page": "/leaderboard/",
-          "pageviews": 19,
-          "visitors": 16
+          "pageviews": 20,
+          "visitors": 17
         },
         {
           "page": "/game-stats/",
@@ -271,14 +271,19 @@
           "visitors": 10
         },
         {
+          "page": "/press/",
+          "pageviews": 10,
+          "visitors": 10
+        },
+        {
           "page": "/blog/",
           "pageviews": 9,
           "visitors": 9
         },
         {
-          "page": "/press/",
+          "page": "/docs/",
           "pageviews": 9,
-          "visitors": 9
+          "visitors": 8
         },
         {
           "page": "/issues/",
@@ -286,18 +291,13 @@
           "visitors": 8
         },
         {
-          "page": "/docs/",
-          "pageviews": 8,
-          "visitors": 7
-        },
-        {
           "page": "/launch",
           "pageviews": 0,
           "visitors": 7
         },
         {
-          "page": "/game-changelog/",
-          "pageviews": 7,
+          "page": "/about/",
+          "pageviews": 6,
           "visitors": 6
         },
         {
@@ -306,8 +306,8 @@
           "visitors": 6
         },
         {
-          "page": "/about/",
-          "pageviews": 5,
+          "page": "/game-changelog/",
+          "pageviews": 6,
           "visitors": 5
         },
         {
@@ -316,12 +316,12 @@
           "visitors": 4
         },
         {
-          "page": "/events/arxiv_3b8e895af2010f42.html",
-          "pageviews": 4,
-          "visitors": 4
+          "page": "/cats/",
+          "pageviews": 3,
+          "visitors": 3
         },
         {
-          "page": "/cats/",
+          "page": "/events/arxiv_3b8e895af2010f42.html",
           "pageviews": 3,
           "visitors": 3
         },
@@ -347,6 +347,11 @@
         },
         {
           "page": "/design-notes/adr-0010-adoption-routing.html",
+          "pageviews": 2,
+          "visitors": 2
+        },
+        {
+          "page": "/docs/CONTRIBUTING_TO_EVENTS.html",
           "pageviews": 2,
           "visitors": 2
         },
@@ -461,11 +466,6 @@
           "visitors": 1
         },
         {
-          "page": "/docs/CONTRIBUTING_TO_EVENTS.html",
-          "pageviews": 1,
-          "visitors": 1
-        },
-        {
           "page": "/events/apollo_scheming_evals_2024.html",
           "pageviews": 1,
           "visitors": 1
@@ -501,11 +501,11 @@
       "results": [
         {
           "country": "US",
-          "visitors": 78
+          "visitors": 77
         },
         {
           "country": "CN",
-          "visitors": 48
+          "visitors": 51
         },
         {
           "country": "SG",
@@ -513,14 +513,14 @@
         },
         {
           "country": "AU",
-          "visitors": 12
+          "visitors": 13
         },
         {
           "country": "DE",
           "visitors": 11
         },
         {
-          "country": "EC",
+          "country": "GB",
           "visitors": 11
         },
         {
@@ -528,16 +528,16 @@
           "visitors": 11
         },
         {
-          "country": "GB",
+          "country": "BR",
           "visitors": 10
         },
         {
-          "country": "BR",
-          "visitors": 9
+          "country": "CO",
+          "visitors": 8
         },
         {
-          "country": "CO",
-          "visitors": 9
+          "country": "EC",
+          "visitors": 8
         },
         {
           "country": "AR",
@@ -568,8 +568,12 @@
           "visitors": 4
         },
         {
-          "country": "AT",
+          "country": "UA",
           "visitors": 3
+        },
+        {
+          "country": "AT",
+          "visitors": 2
         },
         {
           "country": "BE",
@@ -577,6 +581,10 @@
         },
         {
           "country": "BO",
+          "visitors": 2
+        },
+        {
+          "country": "CA",
           "visitors": 2
         },
         {
@@ -604,15 +612,7 @@
           "visitors": 2
         },
         {
-          "country": "UA",
-          "visitors": 2
-        },
-        {
           "country": "BB",
-          "visitors": 1
-        },
-        {
-          "country": "CA",
           "visitors": 1
         },
         {
@@ -633,10 +633,6 @@
         },
         {
           "country": "IQ",
-          "visitors": 1
-        },
-        {
-          "country": "IT",
           "visitors": 1
         },
         {
@@ -698,11 +694,11 @@
   "errors": {},
   "coverage": {
     "days_returned": 30,
-    "first_date": "2026-11-05",
-    "last_date": "2026-12-04",
+    "first_date": "2026-11-06",
+    "last_date": "2026-12-05",
     "missing_dates": [],
     "zero_dates": [],
     "note": "missing_dates are days the API omitted inside the span it returned; they are recorded, never interpolated"
   },
-  "snapshot_date": "2026-12-05"
+  "snapshot_date": "2026-12-06"
 }
