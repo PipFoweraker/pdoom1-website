@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-06T06:13:44.057852+00:00",
+  "generated": "2026-12-07T06:22:01.573383+00:00",
   "overall_status": "WARN",
   "summary": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "acknowledged": 1,
     "ok": 30
   },
@@ -123,13 +123,13 @@
     {
       "name": "league:freshness",
       "status": "ACK",
-      "detail": "current.json is 107.7 days old -- weekly rollover likely stalled",
+      "detail": "current.json is 108.7 days old -- weekly rollover likely stalled",
       "acknowledged": true
     },
     {
       "name": "league:current_week",
       "status": "WARN",
-      "detail": "week 2026_W35 is marked is_current but ended 100.7 days ago -- rollover cadence off"
+      "detail": "week 2026_W35 is marked is_current but ended 101.7 days ago -- rollover cadence off"
     },
     {
       "name": "league:version_drift",
@@ -164,7 +164,12 @@
     {
       "name": "board:liveness_freshness",
       "status": "OK",
-      "detail": "live API checked 5.4h ago"
+      "detail": "live API checked 5.5h ago"
+    },
+    {
+      "name": "board:archived_anomaly",
+      "status": "WARN",
+      "detail": "23 score entries across 2 board(s) from 4 player(s) sit in the permanent anomaly archive (AI Safety Lab, CogDerp, Cognitive Development, Laboratory of Autonomous Systems). Acknowledged history, NOT a regression -- reported every run so it stays visible, never failed on."
     },
     {
       "name": "board:liveness",
