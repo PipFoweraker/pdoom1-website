@@ -4,21 +4,21 @@
   "period": "30d",
   "range": null,
   "source": "https://analytics.pdoom1.com",
-  "captured_at_utc": "2026-12-07T01:31:45+00:00",
+  "captured_at_utc": "2026-12-08T01:31:36+00:00",
   "sections": {
     "aggregate": {
       "results": {
         "pageviews": {
-          "value": 367
+          "value": 351
         },
         "visit_duration": {
-          "value": 156
+          "value": 162
         },
         "visitors": {
-          "value": 289
+          "value": 276
         },
         "visits": {
-          "value": 297
+          "value": 284
         },
         "bounce_rate": {
           "value": 82
@@ -27,11 +27,6 @@
     },
     "timeseries": {
       "results": [
-        {
-          "date": "2026-11-07",
-          "pageviews": 19,
-          "visitors": 16
-        },
         {
           "date": "2026-11-08",
           "pageviews": 9,
@@ -176,6 +171,11 @@
           "date": "2026-12-06",
           "pageviews": 9,
           "visitors": 6
+        },
+        {
+          "date": "2026-12-07",
+          "pageviews": 3,
+          "visitors": 3
         }
       ]
     },
@@ -183,7 +183,7 @@
       "results": [
         {
           "source": "Direct / None",
-          "visitors": 216
+          "visitors": 205
         },
         {
           "source": "Google",
@@ -214,14 +214,6 @@
           "visitors": 1
         },
         {
-          "source": "Gmail",
-          "visitors": 1
-        },
-        {
-          "source": "LinkedIn",
-          "visitors": 1
-        },
-        {
           "source": "T-Online",
           "visitors": 1
         },
@@ -243,13 +235,13 @@
       "results": [
         {
           "page": "/",
-          "pageviews": 127,
-          "visitors": 106
+          "pageviews": 116,
+          "visitors": 96
         },
         {
           "page": "/dashboard/",
-          "pageviews": 56,
-          "visitors": 37
+          "pageviews": 55,
+          "visitors": 36
         },
         {
           "page": "/leaderboard/",
@@ -283,8 +275,8 @@
         },
         {
           "page": "/issues/",
-          "pageviews": 8,
-          "visitors": 8
+          "pageviews": 7,
+          "visitors": 7
         },
         {
           "page": "/launch",
@@ -292,29 +284,24 @@
           "visitors": 7
         },
         {
-          "page": "/about/",
-          "pageviews": 6,
-          "visitors": 6
-        },
-        {
           "page": "/game-changelog/",
           "pageviews": 7,
           "visitors": 6
         },
         {
+          "page": "/about/",
+          "pageviews": 5,
+          "visitors": 5
+        },
+        {
           "page": "/resources/",
-          "pageviews": 7,
-          "visitors": 6
+          "pageviews": 6,
+          "visitors": 5
         },
         {
           "page": "/bug-report/",
           "pageviews": 4,
           "visitors": 4
-        },
-        {
-          "page": "/cats/",
-          "pageviews": 3,
-          "visitors": 3
         },
         {
           "page": "/docs/roadmap/",
@@ -330,6 +317,11 @@
           "page": "/events/arxiv_89cd3ef79c4ea526.html",
           "pageviews": 3,
           "visitors": 3
+        },
+        {
+          "page": "/cats/",
+          "pageviews": 2,
+          "visitors": 2
         },
         {
           "page": "/design-notes/adr-0003-liability-ledger.html",
@@ -375,11 +367,6 @@
           "page": "/metrics/",
           "pageviews": 3,
           "visitors": 2
-        },
-        {
-          "page": "/design-notes/",
-          "pageviews": 1,
-          "visitors": 1
         },
         {
           "page": "/design-notes/adr-0001-spending-buys-sight.html",
@@ -490,6 +477,11 @@
           "page": "/events/arxiv_393a7a93bd7a4f33.html",
           "pageviews": 1,
           "visitors": 1
+        },
+        {
+          "page": "/events/arxiv_3d2e35721e7e6af2.html",
+          "pageviews": 1,
+          "visitors": 1
         }
       ]
     },
@@ -497,7 +489,7 @@
       "results": [
         {
           "country": "US",
-          "visitors": 77
+          "visitors": 68
         },
         {
           "country": "CN",
@@ -505,11 +497,7 @@
         },
         {
           "country": "SG",
-          "visitors": 18
-        },
-        {
-          "country": "AU",
-          "visitors": 12
+          "visitors": 17
         },
         {
           "country": "DE",
@@ -518,6 +506,10 @@
         {
           "country": "VE",
           "visitors": 11
+        },
+        {
+          "country": "AU",
+          "visitors": 10
         },
         {
           "country": "BR",
@@ -604,7 +596,7 @@
           "visitors": 2
         },
         {
-          "country": "SE",
+          "country": "SA",
           "visitors": 2
         },
         {
@@ -640,10 +632,6 @@
           "visitors": 1
         },
         {
-          "country": "NL",
-          "visitors": 1
-        },
-        {
           "country": "NO",
           "visitors": 1
         },
@@ -656,7 +644,7 @@
           "visitors": 1
         },
         {
-          "country": "SA",
+          "country": "SE",
           "visitors": 1
         },
         {
@@ -675,14 +663,14 @@
     "goals": {
       "results": [
         {
-          "events": 15,
+          "events": 14,
           "goal": "Outbound Link: Click",
-          "visitors": 12
+          "visitors": 11
         },
         {
-          "events": 11,
+          "events": 10,
           "goal": "Download",
-          "visitors": 8
+          "visitors": 7
         }
       ]
     }
@@ -690,11 +678,11 @@
   "errors": {},
   "coverage": {
     "days_returned": 30,
-    "first_date": "2026-11-07",
-    "last_date": "2026-12-06",
+    "first_date": "2026-11-08",
+    "last_date": "2026-12-07",
     "missing_dates": [],
     "zero_dates": [],
     "note": "missing_dates are days the API omitted inside the span it returned; they are recorded, never interpolated"
   },
-  "snapshot_date": "2026-12-07"
+  "snapshot_date": "2026-12-08"
 }
