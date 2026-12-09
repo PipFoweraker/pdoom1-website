@@ -4,21 +4,21 @@
   "period": "30d",
   "range": null,
   "source": "https://analytics.pdoom1.com",
-  "captured_at_utc": "2026-12-08T01:31:36+00:00",
+  "captured_at_utc": "2026-12-09T01:31:56+00:00",
   "sections": {
     "aggregate": {
       "results": {
         "pageviews": {
-          "value": 351
+          "value": 358
         },
         "visit_duration": {
-          "value": 162
+          "value": 160
         },
         "visitors": {
-          "value": 276
+          "value": 281
         },
         "visits": {
-          "value": 284
+          "value": 289
         },
         "bounce_rate": {
           "value": 82
@@ -27,11 +27,6 @@
     },
     "timeseries": {
       "results": [
-        {
-          "date": "2026-11-08",
-          "pageviews": 9,
-          "visitors": 8
-        },
         {
           "date": "2026-11-09",
           "pageviews": 7,
@@ -176,6 +171,11 @@
           "date": "2026-12-07",
           "pageviews": 3,
           "visitors": 3
+        },
+        {
+          "date": "2026-12-08",
+          "pageviews": 16,
+          "visitors": 13
         }
       ]
     },
@@ -183,15 +183,15 @@
       "results": [
         {
           "source": "Direct / None",
-          "visitors": 205
+          "visitors": 209
         },
         {
           "source": "Google",
-          "visitors": 55
+          "visitors": 57
         },
         {
           "source": "chatgpt.com",
-          "visitors": 4
+          "visitors": 3
         },
         {
           "source": "go.bsky.app",
@@ -235,13 +235,13 @@
       "results": [
         {
           "page": "/",
-          "pageviews": 116,
-          "visitors": 96
+          "pageviews": 121,
+          "visitors": 100
         },
         {
           "page": "/dashboard/",
-          "pageviews": 55,
-          "visitors": 36
+          "pageviews": 58,
+          "visitors": 39
         },
         {
           "page": "/leaderboard/",
@@ -250,28 +250,33 @@
         },
         {
           "page": "/game-stats/",
-          "pageviews": 12,
-          "visitors": 11
+          "pageviews": 13,
+          "visitors": 12
         },
         {
           "page": "/press/",
-          "pageviews": 11,
-          "visitors": 11
+          "pageviews": 10,
+          "visitors": 10
         },
         {
           "page": "/blog/",
-          "pageviews": 10,
-          "visitors": 10
+          "pageviews": 9,
+          "visitors": 9
         },
         {
           "page": "/events/",
-          "pageviews": 10,
-          "visitors": 10
+          "pageviews": 9,
+          "visitors": 9
         },
         {
           "page": "/docs/",
           "pageviews": 9,
           "visitors": 8
+        },
+        {
+          "page": "/game-changelog/",
+          "pageviews": 8,
+          "visitors": 7
         },
         {
           "page": "/issues/",
@@ -284,14 +289,9 @@
           "visitors": 7
         },
         {
-          "page": "/game-changelog/",
-          "pageviews": 7,
-          "visitors": 6
-        },
-        {
           "page": "/about/",
-          "pageviews": 5,
-          "visitors": 5
+          "pageviews": 6,
+          "visitors": 6
         },
         {
           "page": "/resources/",
@@ -361,11 +361,6 @@
         {
           "page": "/metabolism/",
           "pageviews": 2,
-          "visitors": 2
-        },
-        {
-          "page": "/metrics/",
-          "pageviews": 3,
           "visitors": 2
         },
         {
@@ -482,6 +477,11 @@
           "page": "/events/arxiv_3d2e35721e7e6af2.html",
           "pageviews": 1,
           "visitors": 1
+        },
+        {
+          "page": "/events/arxiv_402f917ef1f85b47.html",
+          "pageviews": 1,
+          "visitors": 1
         }
       ]
     },
@@ -489,7 +489,7 @@
       "results": [
         {
           "country": "US",
-          "visitors": 68
+          "visitors": 70
         },
         {
           "country": "CN",
@@ -497,7 +497,7 @@
         },
         {
           "country": "SG",
-          "visitors": 17
+          "visitors": 16
         },
         {
           "country": "DE",
@@ -512,12 +512,16 @@
           "visitors": 10
         },
         {
-          "country": "BR",
+          "country": "GB",
           "visitors": 10
         },
         {
-          "country": "GB",
-          "visitors": 10
+          "country": "BR",
+          "visitors": 9
+        },
+        {
+          "country": "HK",
+          "visitors": 8
         },
         {
           "country": "AR",
@@ -532,15 +536,15 @@
           "visitors": 7
         },
         {
-          "country": "HK",
-          "visitors": 7
-        },
-        {
           "country": "FR",
-          "visitors": 5
+          "visitors": 6
         },
         {
           "country": "JP",
+          "visitors": 6
+        },
+        {
+          "country": "KR",
           "visitors": 5
         },
         {
@@ -548,20 +552,16 @@
           "visitors": 4
         },
         {
-          "country": "KR",
-          "visitors": 4
-        },
-        {
           "country": "PE",
           "visitors": 4
         },
         {
-          "country": "UA",
+          "country": "ES",
           "visitors": 3
         },
         {
-          "country": "AT",
-          "visitors": 2
+          "country": "UA",
+          "visitors": 3
         },
         {
           "country": "BE",
@@ -573,10 +573,6 @@
         },
         {
           "country": "CA",
-          "visitors": 2
-        },
-        {
-          "country": "ES",
           "visitors": 2
         },
         {
@@ -598,6 +594,14 @@
         {
           "country": "SA",
           "visitors": 2
+        },
+        {
+          "country": "SE",
+          "visitors": 2
+        },
+        {
+          "country": "AT",
+          "visitors": 1
         },
         {
           "country": "BB",
@@ -644,10 +648,6 @@
           "visitors": 1
         },
         {
-          "country": "SE",
-          "visitors": 1
-        },
-        {
           "country": "VN",
           "visitors": 1
         },
@@ -663,14 +663,14 @@
     "goals": {
       "results": [
         {
-          "events": 14,
+          "events": 15,
           "goal": "Outbound Link: Click",
-          "visitors": 11
+          "visitors": 12
         },
         {
-          "events": 10,
+          "events": 11,
           "goal": "Download",
-          "visitors": 7
+          "visitors": 8
         }
       ]
     }
@@ -678,11 +678,11 @@
   "errors": {},
   "coverage": {
     "days_returned": 30,
-    "first_date": "2026-11-08",
-    "last_date": "2026-12-07",
+    "first_date": "2026-11-09",
+    "last_date": "2026-12-08",
     "missing_dates": [],
     "zero_dates": [],
     "note": "missing_dates are days the API omitted inside the span it returned; they are recorded, never interpolated"
   },
-  "snapshot_date": "2026-12-08"
+  "snapshot_date": "2026-12-09"
 }
