@@ -4,21 +4,21 @@
   "period": "30d",
   "range": null,
   "source": "https://analytics.pdoom1.com",
-  "captured_at_utc": "2026-12-09T01:31:56+00:00",
+  "captured_at_utc": "2026-12-10T01:36:26+00:00",
   "sections": {
     "aggregate": {
       "results": {
         "pageviews": {
-          "value": 358
+          "value": 359
         },
         "visit_duration": {
-          "value": 160
+          "value": 159
         },
         "visitors": {
-          "value": 281
+          "value": 282
         },
         "visits": {
-          "value": 289
+          "value": 290
         },
         "bounce_rate": {
           "value": 82
@@ -27,11 +27,6 @@
     },
     "timeseries": {
       "results": [
-        {
-          "date": "2026-11-09",
-          "pageviews": 7,
-          "visitors": 7
-        },
         {
           "date": "2026-11-10",
           "pageviews": 11,
@@ -176,6 +171,11 @@
           "date": "2026-12-08",
           "pageviews": 16,
           "visitors": 13
+        },
+        {
+          "date": "2026-12-09",
+          "pageviews": 8,
+          "visitors": 8
         }
       ]
     },
@@ -183,19 +183,15 @@
       "results": [
         {
           "source": "Direct / None",
-          "visitors": 209
+          "visitors": 212
         },
         {
           "source": "Google",
-          "visitors": 57
+          "visitors": 55
         },
         {
           "source": "chatgpt.com",
-          "visitors": 3
-        },
-        {
-          "source": "go.bsky.app",
-          "visitors": 3
+          "visitors": 4
         },
         {
           "source": "DuckDuckGo",
@@ -206,8 +202,16 @@
           "visitors": 2
         },
         {
+          "source": "go.bsky.app",
+          "visitors": 2
+        },
+        {
           "source": "https://coder.social",
           "visitors": 2
+        },
+        {
+          "source": "Bing",
+          "visitors": 1
         },
         {
           "source": "Facebook",
@@ -215,10 +219,6 @@
         },
         {
           "source": "T-Online",
-          "visitors": 1
-        },
-        {
-          "source": "Twitter",
           "visitors": 1
         },
         {
@@ -235,18 +235,18 @@
       "results": [
         {
           "page": "/",
-          "pageviews": 121,
-          "visitors": 100
+          "pageviews": 119,
+          "visitors": 98
         },
         {
           "page": "/dashboard/",
-          "pageviews": 58,
-          "visitors": 39
+          "pageviews": 59,
+          "visitors": 40
         },
         {
           "page": "/leaderboard/",
-          "pageviews": 22,
-          "visitors": 19
+          "pageviews": 23,
+          "visitors": 20
         },
         {
           "page": "/game-stats/",
@@ -264,19 +264,19 @@
           "visitors": 9
         },
         {
+          "page": "/docs/",
+          "pageviews": 10,
+          "visitors": 9
+        },
+        {
           "page": "/events/",
           "pageviews": 9,
           "visitors": 9
         },
         {
-          "page": "/docs/",
+          "page": "/game-changelog/",
           "pageviews": 9,
           "visitors": 8
-        },
-        {
-          "page": "/game-changelog/",
-          "pageviews": 8,
-          "visitors": 7
         },
         {
           "page": "/issues/",
@@ -294,14 +294,14 @@
           "visitors": 6
         },
         {
-          "page": "/resources/",
-          "pageviews": 6,
+          "page": "/bug-report/",
+          "pageviews": 5,
           "visitors": 5
         },
         {
-          "page": "/bug-report/",
-          "pageviews": 4,
-          "visitors": 4
+          "page": "/resources/",
+          "pageviews": 6,
+          "visitors": 5
         },
         {
           "page": "/docs/roadmap/",
@@ -479,7 +479,7 @@
           "visitors": 1
         },
         {
-          "page": "/events/arxiv_402f917ef1f85b47.html",
+          "page": "/events/arxiv_54c4066155dbf604.html",
           "pageviews": 1,
           "visitors": 1
         }
@@ -489,11 +489,11 @@
       "results": [
         {
           "country": "US",
-          "visitors": 70
+          "visitors": 69
         },
         {
           "country": "CN",
-          "visitors": 52
+          "visitors": 54
         },
         {
           "country": "SG",
@@ -501,7 +501,7 @@
         },
         {
           "country": "DE",
-          "visitors": 11
+          "visitors": 15
         },
         {
           "country": "VE",
@@ -512,20 +512,16 @@
           "visitors": 10
         },
         {
-          "country": "GB",
-          "visitors": 10
+          "country": "BR",
+          "visitors": 9
         },
         {
-          "country": "BR",
+          "country": "GB",
           "visitors": 9
         },
         {
           "country": "HK",
           "visitors": 8
-        },
-        {
-          "country": "AR",
-          "visitors": 7
         },
         {
           "country": "CO",
@@ -542,6 +538,10 @@
         {
           "country": "JP",
           "visitors": 6
+        },
+        {
+          "country": "AR",
+          "visitors": 5
         },
         {
           "country": "KR",
@@ -636,10 +636,6 @@
           "visitors": 1
         },
         {
-          "country": "NO",
-          "visitors": 1
-        },
-        {
           "country": "NP",
           "visitors": 1
         },
@@ -678,11 +674,11 @@
   "errors": {},
   "coverage": {
     "days_returned": 30,
-    "first_date": "2026-11-09",
-    "last_date": "2026-12-08",
+    "first_date": "2026-11-10",
+    "last_date": "2026-12-09",
     "missing_dates": [],
     "zero_dates": [],
     "note": "missing_dates are days the API omitted inside the span it returned; they are recorded, never interpolated"
   },
-  "snapshot_date": "2026-12-09"
+  "snapshot_date": "2026-12-10"
 }
