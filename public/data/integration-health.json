@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T06:18:36.873013+00:00",
+  "generated": "2026-12-12T06:16:27.884140+00:00",
   "overall_status": "WARN",
   "summary": {
     "fail": 0,
@@ -123,13 +123,13 @@
     {
       "name": "league:freshness",
       "status": "ACK",
-      "detail": "current.json is 112.7 days old -- weekly rollover likely stalled",
+      "detail": "current.json is 113.7 days old -- weekly rollover likely stalled",
       "acknowledged": true
     },
     {
       "name": "league:current_week",
       "status": "WARN",
-      "detail": "week 2026_W35 is marked is_current but ended 105.7 days ago -- rollover cadence off"
+      "detail": "week 2026_W35 is marked is_current but ended 106.7 days ago -- rollover cadence off"
     },
     {
       "name": "league:version_drift",
@@ -169,7 +169,7 @@
     {
       "name": "board:archived_anomaly",
       "status": "WARN",
-      "detail": "30 score entries across 4 board(s) from 8 player(s) sit in the permanent anomaly archive (AI Safety Lab, Applied AI Safety, CogDerp, Cognitive Development, Division of Intelligent Agents, Hamthropic, Intelligent Agents Studies, Laboratory of Autonomous Systems). Acknowledged history, NOT a regression -- reported every run so it stays visible, never failed on."
+      "detail": "47 score entries across 6 board(s) from 17 player(s) sit in the permanent anomaly archive (AI Safety Lab, Applied AI Safety, CogDerp, Cognitive Development, Cognitive Systems Studies, Cognitive Systems Studies II, Division of Intelligent Agents, Division of Machine Learning, GRIM, GRIM (Global Risk Intervention Mechanism, Hamthropic, Intelligent Agents Studies, Kaur, Chen & Lindqvist, Laboratory of Autonomous Systems, Notkilleveryone Inc, gronklabs, gronklabs the better). Acknowledged history, NOT a regression -- reported every run so it stays visible, never failed on."
     },
     {
       "name": "board:liveness",
