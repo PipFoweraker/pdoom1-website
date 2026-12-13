@@ -4,7 +4,7 @@
   "period": "30d",
   "range": null,
   "source": "https://analytics.pdoom1.com",
-  "captured_at_utc": "2026-12-12T01:34:53+00:00",
+  "captured_at_utc": "2026-12-13T01:35:25+00:00",
   "sections": {
     "aggregate": {
       "results": {
@@ -12,13 +12,13 @@
           "value": 352
         },
         "visit_duration": {
-          "value": 152
+          "value": 150
         },
         "visitors": {
-          "value": 273
+          "value": 275
         },
         "visits": {
-          "value": 281
+          "value": 283
         },
         "bounce_rate": {
           "value": 82
@@ -27,11 +27,6 @@
     },
     "timeseries": {
       "results": [
-        {
-          "date": "2026-11-12",
-          "pageviews": 14,
-          "visitors": 10
-        },
         {
           "date": "2026-11-13",
           "pageviews": 7,
@@ -176,6 +171,11 @@
           "date": "2026-12-11",
           "pageviews": 20,
           "visitors": 14
+        },
+        {
+          "date": "2026-12-12",
+          "pageviews": 14,
+          "visitors": 12
         }
       ]
     },
@@ -183,23 +183,15 @@
       "results": [
         {
           "source": "Direct / None",
-          "visitors": 205
+          "visitors": 209
         },
         {
           "source": "Google",
           "visitors": 58
         },
         {
-          "source": "DuckDuckGo",
-          "visitors": 2
-        },
-        {
           "source": "chatgpt.com",
-          "visitors": 2
-        },
-        {
-          "source": "danmackinlay.name",
-          "visitors": 2
+          "visitors": 3
         },
         {
           "source": "go.bsky.app",
@@ -214,7 +206,11 @@
           "visitors": 1
         },
         {
-          "source": "https://git.chanpinqingbaoju.com",
+          "source": "DuckDuckGo",
+          "visitors": 1
+        },
+        {
+          "source": "danmackinlay.name",
           "visitors": 1
         },
         {
@@ -227,8 +223,8 @@
       "results": [
         {
           "page": "/",
-          "pageviews": 107,
-          "visitors": 87
+          "pageviews": 105,
+          "visitors": 85
         },
         {
           "page": "/dashboard/",
@@ -241,14 +237,14 @@
           "visitors": 21
         },
         {
-          "page": "/game-stats/",
+          "page": "/events/",
           "pageviews": 13,
-          "visitors": 12
+          "visitors": 13
         },
         {
-          "page": "/events/",
-          "pageviews": 11,
-          "visitors": 11
+          "page": "/game-stats/",
+          "pageviews": 14,
+          "visitors": 13
         },
         {
           "page": "/blog/",
@@ -257,18 +253,13 @@
         },
         {
           "page": "/docs/",
-          "pageviews": 9,
-          "visitors": 8
+          "pageviews": 8,
+          "visitors": 7
         },
         {
           "page": "/game-changelog/",
-          "pageviews": 9,
-          "visitors": 8
-        },
-        {
-          "page": "/press/",
           "pageviews": 8,
-          "visitors": 8
+          "visitors": 7
         },
         {
           "page": "/issues/",
@@ -281,24 +272,34 @@
           "visitors": 7
         },
         {
-          "page": "/about/",
+          "page": "/press/",
+          "pageviews": 7,
+          "visitors": 7
+        },
+        {
+          "page": "/events/arxiv_3b8e895af2010f42.html",
           "pageviews": 6,
           "visitors": 6
         },
         {
-          "page": "/bug-report/",
+          "page": "/about/",
           "pageviews": 5,
           "visitors": 5
         },
         {
-          "page": "/events/arxiv_3b8e895af2010f42.html",
+          "page": "/events/suggest-metadata.html",
           "pageviews": 5,
           "visitors": 5
+        },
+        {
+          "page": "/bug-report/",
+          "pageviews": 4,
+          "visitors": 4
         },
         {
           "page": "/resources/",
-          "pageviews": 5,
-          "visitors": 5
+          "pageviews": 4,
+          "visitors": 4
         },
         {
           "page": "/cats/",
@@ -311,17 +312,17 @@
           "visitors": 3
         },
         {
-          "page": "/events/suggest-metadata.html",
-          "pageviews": 3,
-          "visitors": 3
-        },
-        {
           "page": "/docs/roadmap/",
           "pageviews": 2,
           "visitors": 2
         },
         {
           "page": "/events/arxiv_14ff96fd6948a4bf.html",
+          "pageviews": 2,
+          "visitors": 2
+        },
+        {
+          "page": "/events/arxiv_fda9554f87844fc3.html",
           "pageviews": 2,
           "visitors": 2
         },
@@ -469,11 +470,6 @@
           "page": "/events/arxiv_393a7a93bd7a4f33.html",
           "pageviews": 1,
           "visitors": 1
-        },
-        {
-          "page": "/events/arxiv_3d2e35721e7e6af2.html",
-          "pageviews": 1,
-          "visitors": 1
         }
       ]
     },
@@ -485,7 +481,7 @@
         },
         {
           "country": "CN",
-          "visitors": 55
+          "visitors": 52
         },
         {
           "country": "DE",
@@ -493,15 +489,19 @@
         },
         {
           "country": "SG",
-          "visitors": 14
-        },
-        {
-          "country": "BR",
-          "visitors": 10
+          "visitors": 12
         },
         {
           "country": "VE",
-          "visitors": 10
+          "visitors": 12
+        },
+        {
+          "country": "BR",
+          "visitors": 11
+        },
+        {
+          "country": "CO",
+          "visitors": 11
         },
         {
           "country": "AU",
@@ -524,15 +524,11 @@
           "visitors": 7
         },
         {
-          "country": "CO",
-          "visitors": 6
+          "country": "FR",
+          "visitors": 5
         },
         {
           "country": "JP",
-          "visitors": 6
-        },
-        {
-          "country": "FR",
           "visitors": 5
         },
         {
@@ -554,10 +550,6 @@
         {
           "country": "UA",
           "visitors": 3
-        },
-        {
-          "country": "BE",
-          "visitors": 2
         },
         {
           "country": "BO",
@@ -600,6 +592,10 @@
           "visitors": 1
         },
         {
+          "country": "BE",
+          "visitors": 1
+        },
+        {
           "country": "CH",
           "visitors": 1
         },
@@ -632,6 +628,10 @@
           "visitors": 1
         },
         {
+          "country": "NL",
+          "visitors": 1
+        },
+        {
           "country": "NP",
           "visitors": 1
         },
@@ -659,14 +659,14 @@
     "goals": {
       "results": [
         {
-          "events": 13,
+          "events": 10,
           "goal": "Outbound Link: Click",
-          "visitors": 10
+          "visitors": 9
         },
         {
-          "events": 8,
+          "events": 5,
           "goal": "Download",
-          "visitors": 5
+          "visitors": 4
         }
       ]
     }
@@ -674,11 +674,11 @@
   "errors": {},
   "coverage": {
     "days_returned": 30,
-    "first_date": "2026-11-12",
-    "last_date": "2026-12-11",
+    "first_date": "2026-11-13",
+    "last_date": "2026-12-12",
     "missing_dates": [],
     "zero_dates": [],
     "note": "missing_dates are days the API omitted inside the span it returned; they are recorded, never interpolated"
   },
-  "snapshot_date": "2026-12-12"
+  "snapshot_date": "2026-12-13"
 }
