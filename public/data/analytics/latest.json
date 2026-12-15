@@ -4,34 +4,29 @@
   "period": "30d",
   "range": null,
   "source": "https://analytics.pdoom1.com",
-  "captured_at_utc": "2026-12-14T01:37:20+00:00",
+  "captured_at_utc": "2026-12-15T01:34:48+00:00",
   "sections": {
     "aggregate": {
       "results": {
         "pageviews": {
-          "value": 361
+          "value": 368
         },
         "visit_duration": {
-          "value": 148
+          "value": 145
         },
         "visitors": {
-          "value": 281
+          "value": 287
         },
         "visits": {
-          "value": 289
+          "value": 295
         },
         "bounce_rate": {
-          "value": 82
+          "value": 83
         }
       }
     },
     "timeseries": {
       "results": [
-        {
-          "date": "2026-11-14",
-          "pageviews": 8,
-          "visitors": 5
-        },
         {
           "date": "2026-11-15",
           "pageviews": 16,
@@ -176,6 +171,11 @@
           "date": "2026-12-13",
           "pageviews": 16,
           "visitors": 10
+        },
+        {
+          "date": "2026-12-14",
+          "pageviews": 15,
+          "visitors": 11
         }
       ]
     },
@@ -183,11 +183,11 @@
       "results": [
         {
           "source": "Direct / None",
-          "visitors": 211
+          "visitors": 215
         },
         {
           "source": "Google",
-          "visitors": 58
+          "visitors": 60
         },
         {
           "source": "chatgpt.com",
@@ -223,18 +223,18 @@
       "results": [
         {
           "page": "/",
-          "pageviews": 110,
-          "visitors": 89
+          "pageviews": 114,
+          "visitors": 93
         },
         {
           "page": "/dashboard/",
-          "pageviews": 68,
-          "visitors": 45
+          "pageviews": 69,
+          "visitors": 47
         },
         {
           "page": "/leaderboard/",
-          "pageviews": 24,
-          "visitors": 20
+          "pageviews": 25,
+          "visitors": 21
         },
         {
           "page": "/events/",
@@ -258,22 +258,12 @@
         },
         {
           "page": "/events/arxiv_3b8e895af2010f42.html",
-          "pageviews": 7,
-          "visitors": 7
+          "pageviews": 8,
+          "visitors": 8
         },
         {
           "page": "/game-changelog/",
           "pageviews": 8,
-          "visitors": 7
-        },
-        {
-          "page": "/issues/",
-          "pageviews": 7,
-          "visitors": 7
-        },
-        {
-          "page": "/launch",
-          "pageviews": 0,
           "visitors": 7
         },
         {
@@ -287,9 +277,19 @@
           "visitors": 6
         },
         {
+          "page": "/issues/",
+          "pageviews": 6,
+          "visitors": 6
+        },
+        {
+          "page": "/launch",
+          "pageviews": 0,
+          "visitors": 6
+        },
+        {
           "page": "/about/",
-          "pageviews": 5,
-          "visitors": 5
+          "pageviews": 4,
+          "visitors": 4
         },
         {
           "page": "/bug-report/",
@@ -397,6 +397,11 @@
           "visitors": 1
         },
         {
+          "page": "/design-notes/adr-0014-conferences-presence-location.html",
+          "pageviews": 1,
+          "visitors": 1
+        },
+        {
           "page": "/design-notes/adr-0015-no-printed-doom-deltas.html",
           "pageviews": 1,
           "visitors": 1
@@ -465,11 +470,6 @@
           "page": "/events/arxiv_3d2e35721e7e6af2.html",
           "pageviews": 1,
           "visitors": 1
-        },
-        {
-          "page": "/events/arxiv_54c4066155dbf604.html",
-          "pageviews": 1,
-          "visitors": 1
         }
       ]
     },
@@ -477,22 +477,22 @@
       "results": [
         {
           "country": "US",
-          "visitors": 64
+          "visitors": 65
         },
         {
           "country": "CN",
           "visitors": 52
         },
         {
+          "country": "CO",
+          "visitors": 13
+        },
+        {
           "country": "DE",
-          "visitors": 14
+          "visitors": 13
         },
         {
           "country": "BR",
-          "visitors": 12
-        },
-        {
-          "country": "CO",
           "visitors": 12
         },
         {
@@ -504,11 +504,11 @@
           "visitors": 11
         },
         {
-          "country": "GB",
+          "country": "AU",
           "visitors": 10
         },
         {
-          "country": "AU",
+          "country": "GB",
           "visitors": 9
         },
         {
@@ -548,6 +548,10 @@
           "visitors": 3
         },
         {
+          "country": "CA",
+          "visitors": 3
+        },
+        {
           "country": "IN",
           "visitors": 3
         },
@@ -560,10 +564,6 @@
           "visitors": 3
         },
         {
-          "country": "CA",
-          "visitors": 2
-        },
-        {
           "country": "CZ",
           "visitors": 2
         },
@@ -573,6 +573,10 @@
         },
         {
           "country": "IL",
+          "visitors": 2
+        },
+        {
+          "country": "MX",
           "visitors": 2
         },
         {
@@ -596,6 +600,10 @@
           "visitors": 1
         },
         {
+          "country": "DK",
+          "visitors": 1
+        },
+        {
           "country": "DO",
           "visitors": 1
         },
@@ -604,7 +612,15 @@
           "visitors": 1
         },
         {
+          "country": "GA",
+          "visitors": 1
+        },
+        {
           "country": "HU",
+          "visitors": 1
+        },
+        {
+          "country": "ID",
           "visitors": 1
         },
         {
@@ -621,10 +637,6 @@
         },
         {
           "country": "MU",
-          "visitors": 1
-        },
-        {
-          "country": "MX",
           "visitors": 1
         },
         {
@@ -674,11 +686,11 @@
   "errors": {},
   "coverage": {
     "days_returned": 30,
-    "first_date": "2026-11-14",
-    "last_date": "2026-12-13",
+    "first_date": "2026-11-15",
+    "last_date": "2026-12-14",
     "missing_dates": [],
     "zero_dates": [],
     "note": "missing_dates are days the API omitted inside the span it returned; they are recorded, never interpolated"
   },
-  "snapshot_date": "2026-12-14"
+  "snapshot_date": "2026-12-15"
 }
