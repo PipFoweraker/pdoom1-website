@@ -4,21 +4,21 @@
   "period": "30d",
   "range": null,
   "source": "https://analytics.pdoom1.com",
-  "captured_at_utc": "2026-12-15T01:34:48+00:00",
+  "captured_at_utc": "2026-12-16T01:31:25+00:00",
   "sections": {
     "aggregate": {
       "results": {
         "pageviews": {
-          "value": 368
+          "value": 382
         },
         "visit_duration": {
-          "value": 145
+          "value": 140
         },
         "visitors": {
-          "value": 287
+          "value": 297
         },
         "visits": {
-          "value": 295
+          "value": 305
         },
         "bounce_rate": {
           "value": 83
@@ -27,11 +27,6 @@
     },
     "timeseries": {
       "results": [
-        {
-          "date": "2026-11-15",
-          "pageviews": 16,
-          "visitors": 16
-        },
         {
           "date": "2026-11-16",
           "pageviews": 6,
@@ -176,6 +171,11 @@
           "date": "2026-12-14",
           "pageviews": 15,
           "visitors": 11
+        },
+        {
+          "date": "2026-12-15",
+          "pageviews": 30,
+          "visitors": 26
         }
       ]
     },
@@ -183,34 +183,38 @@
       "results": [
         {
           "source": "Direct / None",
-          "visitors": 215
+          "visitors": 218
         },
         {
           "source": "Google",
-          "visitors": 60
+          "visitors": 66
         },
         {
           "source": "chatgpt.com",
           "visitors": 7
         },
         {
+          "source": "Bing",
+          "visitors": 2
+        },
+        {
           "source": "go.bsky.app",
           "visitors": 2
-        },
-        {
-          "source": "https://coder.social",
-          "visitors": 2
-        },
-        {
-          "source": "Bing",
-          "visitors": 1
         },
         {
           "source": "DuckDuckGo",
           "visitors": 1
         },
         {
+          "source": "Perplexity",
+          "visitors": 1
+        },
+        {
           "source": "danmackinlay.name",
+          "visitors": 1
+        },
+        {
+          "source": "https://coder.social",
           "visitors": 1
         },
         {
@@ -223,13 +227,13 @@
       "results": [
         {
           "page": "/",
-          "pageviews": 114,
-          "visitors": 93
+          "pageviews": 119,
+          "visitors": 97
         },
         {
           "page": "/dashboard/",
-          "pageviews": 69,
-          "visitors": 47
+          "pageviews": 79,
+          "visitors": 54
         },
         {
           "page": "/leaderboard/",
@@ -237,19 +241,19 @@
           "visitors": 21
         },
         {
+          "page": "/game-stats/",
+          "pageviews": 18,
+          "visitors": 17
+        },
+        {
           "page": "/events/",
           "pageviews": 14,
           "visitors": 14
         },
         {
-          "page": "/game-stats/",
-          "pageviews": 15,
-          "visitors": 14
-        },
-        {
           "page": "/blog/",
-          "pageviews": 9,
-          "visitors": 9
+          "pageviews": 8,
+          "visitors": 8
         },
         {
           "page": "/docs/",
@@ -267,8 +271,8 @@
           "visitors": 7
         },
         {
-          "page": "/press/",
-          "pageviews": 7,
+          "page": "/launch",
+          "pageviews": 0,
           "visitors": 7
         },
         {
@@ -278,13 +282,13 @@
         },
         {
           "page": "/issues/",
-          "pageviews": 6,
-          "visitors": 6
+          "pageviews": 5,
+          "visitors": 5
         },
         {
-          "page": "/launch",
-          "pageviews": 0,
-          "visitors": 6
+          "page": "/press/",
+          "pageviews": 5,
+          "visitors": 5
         },
         {
           "page": "/about/",
@@ -297,12 +301,17 @@
           "visitors": 4
         },
         {
+          "page": "/cats/",
+          "pageviews": 4,
+          "visitors": 4
+        },
+        {
           "page": "/resources/",
           "pageviews": 4,
           "visitors": 4
         },
         {
-          "page": "/cats/",
+          "page": "/docs/roadmap/",
           "pageviews": 3,
           "visitors": 3
         },
@@ -322,27 +331,12 @@
           "visitors": 3
         },
         {
-          "page": "/docs/roadmap/",
-          "pageviews": 2,
-          "visitors": 2
-        },
-        {
-          "page": "/events/arxiv_14ff96fd6948a4bf.html",
-          "pageviews": 2,
-          "visitors": 2
-        },
-        {
-          "page": "/metabolism/",
-          "pageviews": 2,
-          "visitors": 2
-        },
-        {
-          "page": "/metrics/",
-          "pageviews": 2,
-          "visitors": 2
-        },
-        {
           "page": "/design-notes/adr-0001-spending-buys-sight.html",
+          "pageviews": 1,
+          "visitors": 1
+        },
+        {
+          "page": "/design-notes/adr-0002-scoring-turns-survived.html",
           "pageviews": 1,
           "visitors": 1
         },
@@ -452,6 +446,11 @@
           "visitors": 1
         },
         {
+          "page": "/events/arxiv_14ff96fd6948a4bf.html",
+          "pageviews": 1,
+          "visitors": 1
+        },
+        {
           "page": "/events/arxiv_21e9aed4c6db2398.html",
           "pageviews": 1,
           "visitors": 1
@@ -470,6 +469,11 @@
           "page": "/events/arxiv_3d2e35721e7e6af2.html",
           "pageviews": 1,
           "visitors": 1
+        },
+        {
+          "page": "/events/arxiv_54c4066155dbf604.html",
+          "pageviews": 1,
+          "visitors": 1
         }
       ]
     },
@@ -481,14 +485,14 @@
         },
         {
           "country": "CN",
-          "visitors": 52
-        },
-        {
-          "country": "CO",
-          "visitors": 13
+          "visitors": 59
         },
         {
           "country": "DE",
+          "visitors": 13
+        },
+        {
+          "country": "SG",
           "visitors": 13
         },
         {
@@ -496,8 +500,8 @@
           "visitors": 12
         },
         {
-          "country": "SG",
-          "visitors": 12
+          "country": "CO",
+          "visitors": 11
         },
         {
           "country": "VE",
@@ -509,14 +513,10 @@
         },
         {
           "country": "GB",
-          "visitors": 9
+          "visitors": 10
         },
         {
           "country": "EC",
-          "visitors": 8
-        },
-        {
-          "country": "HK",
           "visitors": 8
         },
         {
@@ -524,7 +524,15 @@
           "visitors": 7
         },
         {
+          "country": "HK",
+          "visitors": 7
+        },
+        {
           "country": "FR",
+          "visitors": 5
+        },
+        {
+          "country": "IN",
           "visitors": 5
         },
         {
@@ -544,6 +552,10 @@
           "visitors": 4
         },
         {
+          "country": "UA",
+          "visitors": 4
+        },
+        {
           "country": "BE",
           "visitors": 3
         },
@@ -552,15 +564,7 @@
           "visitors": 3
         },
         {
-          "country": "IN",
-          "visitors": 3
-        },
-        {
           "country": "SE",
-          "visitors": 3
-        },
-        {
-          "country": "UA",
           "visitors": 3
         },
         {
@@ -576,7 +580,15 @@
           "visitors": 2
         },
         {
+          "country": "KE",
+          "visitors": 2
+        },
+        {
           "country": "MX",
+          "visitors": 2
+        },
+        {
+          "country": "PL",
           "visitors": 2
         },
         {
@@ -628,10 +640,6 @@
           "visitors": 1
         },
         {
-          "country": "KE",
-          "visitors": 1
-        },
-        {
           "country": "MT",
           "visitors": 1
         },
@@ -641,14 +649,6 @@
         },
         {
           "country": "NL",
-          "visitors": 1
-        },
-        {
-          "country": "NP",
-          "visitors": 1
-        },
-        {
-          "country": "PL",
           "visitors": 1
         },
         {
@@ -671,9 +671,9 @@
     "goals": {
       "results": [
         {
-          "events": 10,
+          "events": 11,
           "goal": "Outbound Link: Click",
-          "visitors": 9
+          "visitors": 10
         },
         {
           "events": 5,
@@ -686,11 +686,11 @@
   "errors": {},
   "coverage": {
     "days_returned": 30,
-    "first_date": "2026-11-15",
-    "last_date": "2026-12-14",
+    "first_date": "2026-11-16",
+    "last_date": "2026-12-15",
     "missing_dates": [],
     "zero_dates": [],
     "note": "missing_dates are days the API omitted inside the span it returned; they are recorded, never interpolated"
   },
-  "snapshot_date": "2026-12-15"
+  "snapshot_date": "2026-12-16"
 }
