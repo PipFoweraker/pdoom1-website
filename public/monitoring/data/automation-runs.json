@@ -1,17 +1,6 @@
 [
   {
     "job": "auto-update-data",
-    "trigger": "repository_dispatch",
-    "timestamp": "2026-11-22T03:46:12.107697Z",
-    "status": "success",
-    "status_reason": "all 2 observed outcomes reported success",
-    "details": {
-      "version-status": "success",
-      "stats-status": "success"
-    }
-  },
-  {
-    "job": "auto-update-data",
     "trigger": "schedule",
     "timestamp": "2026-11-22T06:16:53.384890Z",
     "status": "success",
@@ -1092,6 +1081,17 @@
     "job": "auto-update-data",
     "trigger": "schedule",
     "timestamp": "2026-12-16T18:10:46.011850Z",
+    "status": "success",
+    "status_reason": "all 2 observed outcomes reported success",
+    "details": {
+      "version-status": "success",
+      "stats-status": "success"
+    }
+  },
+  {
+    "job": "auto-update-data",
+    "trigger": "schedule",
+    "timestamp": "2026-12-17T00:24:03.597461Z",
     "status": "success",
     "status_reason": "all 2 observed outcomes reported success",
     "details": {
