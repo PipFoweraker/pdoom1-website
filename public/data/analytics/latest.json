@@ -4,34 +4,29 @@
   "period": "30d",
   "range": null,
   "source": "https://analytics.pdoom1.com",
-  "captured_at_utc": "2026-12-16T01:31:25+00:00",
+  "captured_at_utc": "2026-12-17T01:31:25+00:00",
   "sections": {
     "aggregate": {
       "results": {
         "pageviews": {
-          "value": 382
+          "value": 387
         },
         "visit_duration": {
-          "value": 140
+          "value": 134
         },
         "visitors": {
-          "value": 297
+          "value": 310
         },
         "visits": {
-          "value": 305
+          "value": 318
         },
         "bounce_rate": {
-          "value": 83
+          "value": 84
         }
       }
     },
     "timeseries": {
       "results": [
-        {
-          "date": "2026-11-16",
-          "pageviews": 6,
-          "visitors": 4
-        },
         {
           "date": "2026-11-17",
           "pageviews": 13,
@@ -176,6 +171,11 @@
           "date": "2026-12-15",
           "pageviews": 30,
           "visitors": 26
+        },
+        {
+          "date": "2026-12-16",
+          "pageviews": 11,
+          "visitors": 17
         }
       ]
     },
@@ -183,11 +183,11 @@
       "results": [
         {
           "source": "Direct / None",
-          "visitors": 218
+          "visitors": 226
         },
         {
           "source": "Google",
-          "visitors": 66
+          "visitors": 71
         },
         {
           "source": "chatgpt.com",
@@ -227,13 +227,13 @@
       "results": [
         {
           "page": "/",
-          "pageviews": 119,
-          "visitors": 97
+          "pageviews": 121,
+          "visitors": 100
         },
         {
           "page": "/dashboard/",
-          "pageviews": 79,
-          "visitors": 54
+          "pageviews": 80,
+          "visitors": 55
         },
         {
           "page": "/leaderboard/",
@@ -251,9 +251,14 @@
           "visitors": 14
         },
         {
+          "page": "/launch",
+          "pageviews": 0,
+          "visitors": 13
+        },
+        {
           "page": "/blog/",
-          "pageviews": 8,
-          "visitors": 8
+          "pageviews": 9,
+          "visitors": 9
         },
         {
           "page": "/docs/",
@@ -271,14 +276,14 @@
           "visitors": 7
         },
         {
-          "page": "/launch",
-          "pageviews": 0,
-          "visitors": 7
-        },
-        {
           "page": "/events/suggest-metadata.html",
           "pageviews": 6,
           "visitors": 6
+        },
+        {
+          "page": "/bug-report/",
+          "pageviews": 5,
+          "visitors": 5
         },
         {
           "page": "/issues/",
@@ -292,11 +297,6 @@
         },
         {
           "page": "/about/",
-          "pageviews": 4,
-          "visitors": 4
-        },
-        {
-          "page": "/bug-report/",
           "pageviews": 4,
           "visitors": 4
         },
@@ -329,6 +329,11 @@
           "page": "/frontier-labs/",
           "pageviews": 3,
           "visitors": 3
+        },
+        {
+          "page": "/docs/CONTRIBUTING_TO_EVENTS.html",
+          "pageviews": 2,
+          "visitors": 2
         },
         {
           "page": "/design-notes/adr-0001-spending-buys-sight.html",
@@ -431,11 +436,6 @@
           "visitors": 1
         },
         {
-          "page": "/docs/CONTRIBUTING_TO_EVENTS.html",
-          "pageviews": 1,
-          "visitors": 1
-        },
-        {
           "page": "/events/apollo_scheming_evals_2024.html",
           "pageviews": 1,
           "visitors": 1
@@ -481,15 +481,15 @@
       "results": [
         {
           "country": "US",
-          "visitors": 65
+          "visitors": 67
         },
         {
           "country": "CN",
-          "visitors": 59
+          "visitors": 66
         },
         {
           "country": "DE",
-          "visitors": 13
+          "visitors": 14
         },
         {
           "country": "SG",
@@ -500,10 +500,6 @@
           "visitors": 12
         },
         {
-          "country": "CO",
-          "visitors": 11
-        },
-        {
           "country": "VE",
           "visitors": 11
         },
@@ -512,19 +508,23 @@
           "visitors": 10
         },
         {
-          "country": "GB",
+          "country": "CO",
           "visitors": 10
+        },
+        {
+          "country": "GB",
+          "visitors": 9
         },
         {
           "country": "EC",
           "visitors": 8
         },
         {
-          "country": "AR",
-          "visitors": 7
+          "country": "HK",
+          "visitors": 8
         },
         {
-          "country": "HK",
+          "country": "AR",
           "visitors": 7
         },
         {
@@ -564,12 +564,12 @@
           "visitors": 3
         },
         {
-          "country": "SE",
+          "country": "CZ",
           "visitors": 3
         },
         {
-          "country": "CZ",
-          "visitors": 2
+          "country": "SE",
+          "visitors": 3
         },
         {
           "country": "FI",
@@ -589,6 +589,10 @@
         },
         {
           "country": "PL",
+          "visitors": 2
+        },
+        {
+          "country": "RU",
           "visitors": 2
         },
         {
@@ -640,6 +644,10 @@
           "visitors": 1
         },
         {
+          "country": "MM",
+          "visitors": 1
+        },
+        {
           "country": "MT",
           "visitors": 1
         },
@@ -686,11 +694,11 @@
   "errors": {},
   "coverage": {
     "days_returned": 30,
-    "first_date": "2026-11-16",
-    "last_date": "2026-12-15",
+    "first_date": "2026-11-17",
+    "last_date": "2026-12-16",
     "missing_dates": [],
     "zero_dates": [],
     "note": "missing_dates are days the API omitted inside the span it returned; they are recorded, never interpolated"
   },
-  "snapshot_date": "2026-12-16"
+  "snapshot_date": "2026-12-17"
 }
