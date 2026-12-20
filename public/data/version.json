@@ -19,7 +19,7 @@
     "open_issues_and_prs": 228,
     "last_updated": "2026-10-30T03:08:08Z"
   },
-  "last_updated": "2026-12-19T18:09:34.947058",
+  "last_updated": "2026-12-20T00:25:09.344497",
   "game_stats": {
     "baseline_doom_percent": null,
     "frontier_labs_count": 6,
@@ -36,7 +36,7 @@
         "tracking": "https://github.com/PipFoweraker/pdoom1-website/issues/177"
       }
     },
-    "last_calculated": "2026-12-19T18:09:34.947051",
+    "last_calculated": "2026-12-20T00:25:09.344491",
     "frontier_labs_source": {
       "file": "/data/frontier-labs.json",
       "predicate": "roster.labs where kind == \"real\" and status == \"active\"",
