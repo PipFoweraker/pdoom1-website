@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T06:13:58.307792+00:00",
+  "generated": "2026-12-24T06:14:09.397965+00:00",
   "overall_status": "WARN",
   "summary": {
     "fail": 0,
@@ -123,13 +123,13 @@
     {
       "name": "league:freshness",
       "status": "ACK",
-      "detail": "current.json is 124.7 days old -- weekly rollover likely stalled",
+      "detail": "current.json is 125.7 days old -- weekly rollover likely stalled",
       "acknowledged": true
     },
     {
       "name": "league:current_week",
       "status": "WARN",
-      "detail": "week 2026_W35 is marked is_current but ended 117.7 days ago -- rollover cadence off"
+      "detail": "week 2026_W35 is marked is_current but ended 118.7 days ago -- rollover cadence off"
     },
     {
       "name": "league:version_drift",
